@@ -58,7 +58,7 @@ Die 1200 steht für 12 Monate × 100 (Prozent). Beispiel: 1.000,00 × 15 / 1200 
 
 Ein Konto wird erst aktualisiert, wenn das **nächste** Konto gelesen wird. Nach dem letzten Konto kommt keines mehr. Für diesen Fall gibt es zwar einen `ELSE`-Zweig, er wird aber nie erreicht: Sobald `END-OF-FILE` auf `'Y'` steht, endet die Schleife sofort.
 
-**Test mit drei Konten, ausgeführt mit GnuCOBOL unter Linux, nicht auf z/OS (Saldo je 1.000,00, Zinssatz 15 %, erwarteter Zins je 12,50):**
+**Test mit drei Konten, von einer KI mit GnuCOBOL unter Linux ausgeführt, nicht auf z/OS (Saldo je 1.000,00, Zinssatz 15 %, erwarteter Zins je 12,50):**
 
 | Konto | Vorher | Nachher (Original) | Nachher (korrigiert) |
 |---|---:|---:|---:|
