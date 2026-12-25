@@ -2,7 +2,11 @@
 
 Ein kleines Übungsprojekt aus Sicht des **Application Supports**: Ein COBOL-Batchjob läuft fehlerfrei durch, liefert aber ein falsches Ergebnis. Ich zeige den Fehler, die Ursache, die Korrektur und eine Kontrolle, die solche Fehler künftig meldet.
 
-**Technik:** COBOL, JCL, z/OS (IBM Z Xplore), VS Code mit Zowe Explorer, Python
+**Technik:** 
+- COBOL
+- JCL
+- z/OS (IBM Z Xplore)
+- VS Code mit Zowe Explorer
 
 ## Worum geht es?
 
@@ -64,7 +68,7 @@ ALLE KONTOSUMMEN           52,50
 KONTROLLE OK
 ```
 
-## Tests
+## Tests (CLIP)
 
 | Test | Erwartet |
 |---|---|
@@ -82,7 +86,7 @@ Ausgeführt auf z/OS (IBM Z Xplore):
 
 <img src="bilder/3.%20zinsneu.png" width="600" alt="Ergebnis von ZINSNEU">
 
-## Selbst ausführen
+## Selbst ausführen [CLIP](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/bilder/zinsneu%20test.mp4)
 
 Voraussetzungen: Zugang zu z/OS (kostenlos über [IBM Z Xplore](https://www.ibm.com/products/z/resources/zxplore)), eingerichtete Zowe CLI und die Bibliotheken `<USER>.CBL`, `<USER>.JCL` und `<USER>.LOAD`.
 
