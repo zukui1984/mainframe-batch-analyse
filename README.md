@@ -95,5 +95,5 @@ zowe jobs submit data-set "<USER>.JCL(ZINSNEU)" --view-all-spool-content
 
 ## Bezug zur Praxis
 
-Denselben Fehlertyp gibt es im Programm `CBACT04C` der öffentlichen Demoanwendung AWS CardDemo. Er ist dort als [Issue #64](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/issues/64) gemeldet. Meine Analyse mit Datenfluss, Risiken beim Neustart und Checkliste für Störungen steht in [`carddemo/ANALYSE.md`](carddemo/ANALYSE.md).
+Denselben Fehlertyp gibt es im Programm `CBACT04C` der öffentlichen Demoanwendung AWS CardDemo. Er ist dort als [Issue #64](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/issues/64) gemeldet. Meine Analyse mit Datenfluss, Risiken beim Neustart und Checkliste für Störungen steht in [`carddemo/ANALYSE.md`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/carddemo/ANALYSE.md).
 
