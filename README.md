@@ -21,10 +21,10 @@ flowchart LR
 
 | Datei | Inhalt |
 |---|---|
-| [`cobol/ZINSALT.cbl`](cobol/ZINSALT.cbl) | Programm **mit** Fehler |
-| [`cobol/ZINSNEU.cbl`](cobol/ZINSNEU.cbl) | Korrigiertes Programm mit Kontrollsumme |
-| [`jcl/ZINSALT.jcl`](jcl/ZINSALT.jcl), [`jcl/ZINSNEU.jcl`](jcl/ZINSNEU.jcl) | Jobs zum Übersetzen und Starten, mit Testdaten |
-| [`carddemo/ANALYSE.md`](carddemo/ANALYSE.md) | Derselbe Fehlertyp in einer größeren Anwendung (AWS CardDemo) |
+| [`cobol/ZINSALT.cbl`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/cobol/ZINSALT.cbl) | Programm **mit** Fehler |
+| [`cobol/ZINSNEU.cbl`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/cobol/ZINSNEU.cbl) | Korrigiertes Programm mit Kontrollsumme |
+| [`jcl/ZINSALT.jcl`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/jcl/ZINSALT.jcl), [`jcl/ZINSNEU.jcl`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/jcl/ZINSNEU.jcl) | Jobs zum Übersetzen und Starten, mit Testdaten |
+| [`carddemo/ANALYSE.md`](https://github.com/zukui1984/mainframe-batch-analyse/blob/master/carddemo/ANALYSE.md) | Derselbe Fehlertyp in einer größeren Anwendung (AWS CardDemo) |
 
 ## Der Fehler
 
@@ -72,11 +72,15 @@ KONTROLLE OK
 | `ZINSNEU` starten | `CC 0000`, `KONTROLLE OK` |
 | `ZINSNEU` ohne die Korrektur starten | `CC 0004`, `KONTROLLE FEHLER` (52,50 gegen 27,50) |
 
-Ausgeführt auf z/OS (IBM Z Xplore) am [HIER DATUM EINTRAGEN]:
+Ausgeführt auf z/OS (IBM Z Xplore):
 
-![Ergebnis von ZINSALT](bilder/zinsalt.png)
+**ZINSALT Ergebnis**
 
-![Ergebnis von ZINSNEU](bilder/zinsneu.png)
+<img src="bilder/2.%20zinsalt.png" width="600" alt="Ergebnis von ZINSALT">
+
+**ZINSNEU Ergebnis**
+
+<img src="bilder/3.%20zinsneu.png" width="600" alt="Ergebnis von ZINSNEU">
 
 ## Selbst ausführen
 
@@ -93,15 +97,3 @@ zowe jobs submit data-set "<USER>.JCL(ZINSNEU)" --view-all-spool-content
 
 Denselben Fehlertyp gibt es im Programm `CBACT04C` der öffentlichen Demoanwendung AWS CardDemo. Er ist dort als [Issue #64](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/issues/64) gemeldet. Meine Analyse mit Datenfluss, Risiken beim Neustart und Checkliste für Störungen steht in [`carddemo/ANALYSE.md`](carddemo/ANALYSE.md).
 
-## Einsatz von KI
-
-Code und Texte sind mit Unterstützung von KI (Claude) entstanden. Die Jobs habe ich selbst auf z/OS ausgeführt und die Ergebnisse nachgerechnet. Alle Testdaten sind erfunden.
-
-## Was ich gelernt habe
-
-[HIER 3 BIS 4 EIGENE SÄTZE EINTRAGEN]
-
-## Über mich
-
-Nicky Kosasih, fast sechs Jahre Erfahrung im Application Support.
-Mainframe-Grundlagen: [IBM Z Xplore – Advanced](https://www.credly.com/badges/265540a1-254e-425b-9454-293cb0928260)
