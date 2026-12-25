@@ -92,3 +92,16 @@ zowe jobs submit data-set "<USER>.JCL(ZINSNEU)" --view-all-spool-content
 ## Bezug zur Praxis
 
 Denselben Fehlertyp gibt es im Programm `CBACT04C` der öffentlichen Demoanwendung AWS CardDemo. Er ist dort als [Issue #64](https://github.com/aws-samples/aws-mainframe-modernization-carddemo/issues/64) gemeldet. Meine Analyse mit Datenfluss, Risiken beim Neustart und Checkliste für Störungen steht in [`carddemo/ANALYSE.md`](carddemo/ANALYSE.md).
+
+## Einsatz von KI
+
+Code und Texte sind mit Unterstützung von KI (Claude) entstanden. Die Jobs habe ich selbst auf z/OS ausgeführt und die Ergebnisse nachgerechnet. Alle Testdaten sind erfunden.
+
+## Was ich gelernt habe
+
+[HIER 3 BIS 4 EIGENE SÄTZE EINTRAGEN]
+
+## Über mich
+
+Nicky Kosasih, fast sechs Jahre Erfahrung im Application Support.
+Mainframe-Grundlagen: [IBM Z Xplore – Advanced](https://www.credly.com/badges/265540a1-254e-425b-9454-293cb0928260)
