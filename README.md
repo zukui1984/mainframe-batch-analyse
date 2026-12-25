@@ -92,7 +92,7 @@ Die drei Korrekturzeilen sind auskommentiert. Der Job endet mit `CC 0004`, weil 
 
 <img src="bilder/zinsneu-test.gif" width="800" alt="Test ohne Korrektur: Job endet mit CC 0004">
 
-## Selbst ausführen <img src="https://github.com/zukui1984/mainframe-batch-analyse/blob/master/bilder/zinsneu-test.gif" width="800" alt="Test ohne Korrektur: Job endet mit CC 0004">
+## Selbst ausführen
 
 Voraussetzungen: Zugang zu z/OS (kostenlos über [IBM Z Xplore](https://www.ibm.com/products/z/resources/zxplore)), eingerichtete Zowe CLI und die Bibliotheken `<USER>.CBL`, `<USER>.JCL` und `<USER>.LOAD`.
 
