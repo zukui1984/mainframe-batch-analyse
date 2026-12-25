@@ -86,7 +86,7 @@ Ausgeführt auf z/OS (IBM Z Xplore):
 
 <img src="bilder/3.%20zinsneu.png" width="600" alt="Ergebnis von ZINSNEU">
 
-**ZINSNEU ohne die Korrektur (Test der Kontrolle)**
+**ZINSNEU ohne die Korrektur (Test der Kontrolle) - Clip klicken**
 
 Die drei Korrekturzeilen sind auskommentiert. Der Job endet mit `CC 0004`, weil die Summen nicht übereinstimmen (52,50 gegen 27,50).
 
@@ -109,7 +109,7 @@ Denselben Fehlertyp gibt es im Programm `CBACT04C` der öffentlichen Demoanwendu
 
 ## Einsatz von KI
 
-Code und Texte sind mit Unterstützung von KI (Claude) entstanden. Die Jobs habe ich selbst auf z/OS ausgeführt und die Ergebnisse geprüft. Alle Testdaten sind erfunden. Der Fehler ist absichtlich eingebaut, nach dem Vorbild von CBACT04C aus AWS CardDemo.
+Code und Texte sind mit Unterstützung von KI entstanden. Die Jobs habe ich selbst auf z/OS ausgeführt und die Ergebnisse geprüft. Alle Testdaten sind erfunden. Der Fehler ist absichtlich eingebaut, nach dem Vorbild von CBACT04C aus AWS CardDemo.
 
 ## Über mich
 
