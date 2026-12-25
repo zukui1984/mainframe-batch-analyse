@@ -1,7 +1,5 @@
 # Mainframe-Praxisprojekt: Zinsberechnung mit COBOL und JCL
 
-<img src="bilder/zinsneu-test.gif" width="800" alt="Test ohne Korrektur: Job endet mit CC 0004">
-
 Ein kleines Übungsprojekt aus Sicht des **Application Supports**: Ein COBOL-Batchjob läuft fehlerfrei durch, liefert aber ein falsches Ergebnis. Ich zeige den Fehler, die Ursache, die Korrektur und eine Kontrolle, die solche Fehler künftig meldet.
 
 **Technik:** 
