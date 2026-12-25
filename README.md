@@ -70,7 +70,7 @@ KONTROLLE OK
 
 ## Tests 
 
-| Test | Erwartet |
+| Test | Ergebnis |
 |---|---|
 | `ZINSALT` starten | `CC 0000`, aber Summe für Konto 0003 fehlt |
 | `ZINSNEU` starten | `CC 0000`, `KONTROLLE OK` |
@@ -86,7 +86,7 @@ Ausgeführt auf z/OS (IBM Z Xplore):
 
 <img src="bilder/3.%20zinsneu.png" width="600" alt="Ergebnis von ZINSNEU">
 
-**ZINSNEU ohne die Korrektur (Test der Kontrolle) - Clip klicken**
+**ZINSNEU ohne die Korrektur (Test der Kontrolle)**
 
 Die drei Korrekturzeilen sind auskommentiert. Der Job endet mit `CC 0004`, weil die Summen nicht übereinstimmen (52,50 gegen 27,50).
 
@@ -116,3 +116,4 @@ Code und Texte sind mit Unterstützung von KI entstanden. Die Jobs habe ich selb
 Nicky Kosasih, fast sechs Jahre Erfahrung im Application Support.
 Mainframe-Grundlagen: [IBM Z Xplore – Advanced](https://www.credly.com/badges/265540a1-254e-425b-9454-293cb0928260)
 
+Weiteres Projekt: [Transaktionen prüfen und Ablehnungen bearbeiten](https://github.com/zukui1984/mainframe-transaktionspruefung)
